@@ -1,0 +1,196 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fdf6ee; /* Warm cream background from About Us to Offer */
+}
+
+.navbar {
+    background-color: #3b2a20;
+    padding: 15px 20px;
+    text-align: center;
+}
+
+.logo {
+    color: #f5c16c;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: bold;
+    margin-right: 18px;
+}
+
+.nav-links a {
+    color: white;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: 1px solid #f5c16c;
+    padding: 1px 5px;
+    border-radius: 20px;
+    margin: 0px 4px;
+}
+
+.hero {
+    background-color: #c8742f;
+    padding: 80px 0px;
+    text-align: center;
+    color: white;
+}
+
+.hero-small {
+    font-style: italic;
+}
+
+.hero-title {
+    font-size: 62px;
+    text-transform: uppercase;
+    font-family: Georgia, serif;
+    padding: 1px 10px;
+    margin: 10px;
+}
+
+.hero-text {
+    font-size: 20px;
+    font-family: Georgia, serif;
+    margin-bottom: 30px;
+}
+
+.btn {
+    text-decoration: none;
+    text-transform: uppercase;
+    padding: 10px;
+    border: 1px solid white;
+    color: white;
+    border-radius: 20px;
+    background-color: #3b2a20;
+    font-weight: bold;
+}
+
+.section {
+    text-align: center;
+    background-color: #fdf6ee;
+    padding: 30px 20px;
+}
+
+.section-title {
+    border-bottom: 2px solid orange;
+    max-width: 120px;
+    margin: 20px auto 30px auto;
+}
+
+.about-text {
+    max-width: 900px;
+    font-size: 20px;
+    margin: 0px auto;
+    line-height: 1.6;
+}
+
+#menu {
+    background-color: #f6e6d3;
+    max-width: 900px;
+    max-height: 500px;
+    margin: 0px auto;
+    overflow-y: scroll;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.card {
+    height: 250px;
+    width: 250px;
+    margin: 10px;
+    background-color: aliceblue;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.card-icon {
+    height: 75px;
+    width: 75px;
+    background-color: #f6e6d3;
+    font-size: 40px;
+    margin: 4px auto;
+    border-radius: 50%;
+    padding-top: 8px;
+    border: 4px dotted rgb(235, 182, 10);
+}
+
+.card-title {
+    margin: 10px;
+}
+
+.offer {
+    background-color: #c8742f;
+    text-align: center;
+    padding: 10px 0;
+}
+
+.offer-text {
+    font-size: 20px;
+    padding: 20px 0px;
+    border-top: 4px dotted red;
+    border-bottom: 4px solid rgb(235, 182, 10);
+    margin: 20px;
+}
+
+/* Total page background change from "What People Say" down to the bottom */
+.offer ~ .section,
+.offer ~ div,
+.offer ~ footer {
+    background-color: #ebd4b7;
+}
+
+/* Feedback box background */
+.reviews-box {
+    max-width: 650px;
+    max-height: 220px;
+    background-color: #fffaf3;
+    border: 2px solid #c8742f;
+    border-radius: 12px;
+    padding: 12px;
+    margin: 10px auto;
+    overflow-y: scroll;
+}
+
+.reviews-box .review {
+    font-size: 20px;
+    color: #3b2a20;
+    background-color: #f6e6d3;
+    border-left: 4px solid #c8742f;
+    border-radius: 6px;
+    margin: 10px;
+    padding: 10px 14px;
+    text-align: left;
+}
+
+/* Visit Us cards */
+.info-box {
+    height: 210px;
+    width: 270px;
+    background-color: #3b2a20;
+    color: #fdf6ee;
+    border: 2px solid #f5c16c;
+    border-top: 6px solid #c8742f;
+    border-radius: 14px;
+    display: inline-block;
+    vertical-align: top;
+    margin: 15px;
+    padding: 22px 18px;
+    box-shadow: 0 8px 18px rgba(59, 42, 32, 0.2);
+}
+
+.info-box h3 {
+    color: #f5c16c;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+    border-bottom: 1px dashed #f5c16c;
+}
+
+.info-box p {
+    font-size: 16px;
+    line-height: 1.6;
+}
